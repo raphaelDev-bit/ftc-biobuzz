@@ -43,9 +43,12 @@ public class autonomus extends LinearOpMode {
                     (colors.red > colors.blue * 1.5) &&
                     (colors.green > colors.blue * 1.5);
 
+            boolean isRead = (colors.red > 0.05 && colors.green < 0.05) &&
+                    (colors.red > colors.blue * 1.5);
+
             if (estJaune) {
                 telemetry.addData("yellow", "true");
-            } else {
+            }else {
                 telemetry.addData("yellow", "false");
             }
 
@@ -55,10 +58,6 @@ public class autonomus extends LinearOpMode {
             telemetry.addData("Distance (cm)", "%.1f", distance);
             telemetry.update();
             sleep(1000);
-
-
-
-
 
 
         }

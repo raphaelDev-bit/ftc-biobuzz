@@ -87,7 +87,7 @@ public class TeleOpBioBuzz extends LinearOpMode {
             telemetry.addLine("=== BIOBUZZ TELEOP | EDITION & MAPPAGE ===");
             telemetry.addData("Drive [B] " + (driveEdition.isEditionModeActive() ? "[ACTIF]" : "[--]"), "%.2f  <- Stick G (Y) + Stick D (X)", driveValue);
             telemetry.addData("Intake [X] " + (intakeEdition.isEditionModeActive() ? "[ACTIF]" : "[--]"), "%.2f  <- Gachette G (LT) [%s]", intakeValue, gamepad1.left_trigger > 0.3 ? "ON" : "OFF");
-            telemetry.addData("Launcher", "%.2f  <- Gachette D (RT) [%s]", launcherValue, gamepad1.right_trigger > 0.3 ? "ON" : "OFF");
+
 
             telemetry.addLine("--- Moteurs & Servos ---");
             telemetry.addLine("Avance : Stick G (Y) | Tourne : Stick D (X) | Edit: [B]");
@@ -95,6 +95,7 @@ public class TeleOpBioBuzz extends LinearOpMode {
             telemetry.addLine("launcherMotor          : Gachette D (RT)  | Fixe");
             telemetry.addLine("intakeServoL/R + windm.: Continu auto (aucun bouton)");
             telemetry.addLine("Ajustement valeur      : D-Pad Haut / Bas");
+
             telemetry.update();
         }
     }

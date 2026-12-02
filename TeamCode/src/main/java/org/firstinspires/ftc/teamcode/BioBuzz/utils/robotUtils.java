@@ -1,4 +1,4 @@
-package org.firstinspires.ftc.teamcode;
+package org.firstinspires.ftc.teamcode.BioBuzz.utils;
 
 import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.hardware.DcMotor;
@@ -7,7 +7,7 @@ import com.qualcomm.robotcore.hardware.HardwareMap;
 import com.qualcomm.robotcore.hardware.Servo;
 import com.qualcomm.robotcore.util.ElapsedTime;
 
-public class RobotGoBilda {
+public class robotUtils{
 
     // --- MOTEURS ET SERVOS ---
     public DcMotor leftFront, leftRear, rightFront, rightRear;
@@ -25,7 +25,7 @@ public class RobotGoBilda {
     public static final double TRACK_WIDTH_CM = 38.0;
 
     // --- INITIALISATION ---
-    public RobotGoBilda(LinearOpMode opMode) {
+    public robotUtils(LinearOpMode opMode) {
         this.opMode = opMode;
         HardwareMap hw = opMode.hardwareMap;
 
